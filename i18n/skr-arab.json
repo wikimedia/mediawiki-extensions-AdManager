@@ -1,0 +1,34 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"admanager": "Ad Manager",
+	"admanagerzones": "Ad Manager زون",
+	"admanager-desc": "[[Special:AdManager|خاص صفحہ]] ݙیندی ہے جیہڑا سسٹم منتظماں کوں صفحیاں یا کیٹیگریاں کیتے زون لاوݨ دی اجازت ݙیندا ہے",
+	"admanager_docu": "صفحے یا ساری کیٹیگری دا اشتہار زون رلاوݨ یا ہٹاوݨ کیتے، صفحے یا کیٹیگری دا عنوان رلاؤ یا ہٹاؤ۔",
+	"admanagerzones_docu": "ہر اشتہار زون نمبر اپݨی لائن تے لکھو۔",
+	"admanager_invalidtargetpage": "عنوان \"$1\" نال کُئی صفحہ کائنی لبھیا۔",
+	"admanager_invalidtargetcategory": "عنوان \"$1\" نال کُئی کیٹیگری کائنی لبھی۔",
+	"admanager_notable": "غلطی! ضروری ڈیٹا بیس جدول کائنی لبھیا! پہلے update.php چلاؤ۔",
+	"admanager_noAdManagerZones": "غلطی! تساں کوں کجھ اشتہار زون شامل کرݨے چاہیدے ہن۔ اونھاں کوں [[Special:AdManagerZones|Ad Manager زون]] تے لکھو۔",
+	"admanager_labelPage": "صفحہ عنوان",
+	"admanager_labelCategory": "کیٹیگری ناں",
+	"admanager_submit": "جمع کرو",
+	"admanager_noads": "کُئی اشتہار کائنی ݙکھاؤ",
+	"admanager_Page": "صفحے",
+	"admanager_Category": "کیٹیگریاں",
+	"admanager_added": "تُہاݙیاں تبدیلیاں سانبھیاں ڳئیاں ہِن۔",
+	"admanager_addedzone": "زون $1 رلایا ڳیا۔",
+	"admanager_removedzone": "زون $1 ہٹایا ڳیا۔",
+	"admanager_nozonesadded": "کُئی زون کائنی رلایا ڳیا۔",
+	"admanager_nozonesremoved": "کُئی زون کائنی ہٹایا ڳیا۔",
+	"admanager_zonenum": "زون #: $1",
+	"admanager_zonenotnumber": "غلطی! $1 نمبر کائنی۔",
+	"admanager_return": "[[Special:AdManager|Ad Manager]] تے واپس ونڄو",
+	"admanager_gotoads": "[[Special:AdManager|اشتہار جاہ سودھو]]",
+	"admanager_gotozones": "[[Special:AdManagerZones|اشتہار زون سودھو]]",
+	"action-admanager": "اشتہار ترتیب سنبھالو",
+	"right-admanager": "[[Special:AdManager|اشتہاراں دی ترتیب سنبھالو]]"
+}
